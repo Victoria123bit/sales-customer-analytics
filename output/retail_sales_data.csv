@@ -1,0 +1,11 @@
+OrderID,OrderDate,CustomerName,Region,ProductName,UnitPrice,Quantity,Revenue
+1001,2026-02-01,Ada,Lagos,Laptop,500000.0,2,1000000.0
+1002,2026-02-02,John,Abuja,Phone,300000.0,1,300000.0
+1003,2026-02-03,Mary,Ibadan,Tablet,150000.0,3,450000.0
+1004,2026-02-04,Grace,Lagos,Phone,300000.0,2,600000.0
+1005,2026-02-05,Ada,Lagos,Tablet,150000.0,2,300000.0
+1006,2026-02-06,Peter,Kano,Laptop,500000.0,1,500000.0
+1007,2026-02-07,John,Abuja,Tablet,150000.0,1,150000.0
+1008,2026-02-08,Grace,Lagos,Laptop,500000.0,1,500000.0
+1009,2026-02-09,Mary,Ibadan,Phone,300000.0,2,600000.0
+1010,2026-02-10,Ada,Lagos,Laptop,500000.0,1,500000.0

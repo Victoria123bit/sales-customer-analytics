@@ -1,0 +1,4 @@
+ProductName,Total_Revenue,Total_Quantity,Number_of_Orders,Revenue_Contribution_Percent
+Laptop,2500000.0,5,4,51.02040816326531
+Phone,1500000.0,5,3,30.612244897959183
+Tablet,900000.0,6,3,18.367346938775512
