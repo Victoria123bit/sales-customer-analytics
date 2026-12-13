@@ -1,10 +1,10 @@
-# Sales and Customer Analytics
+﻿# Sales and Customer Analytics
 
 ## 1. Project Overview
 
 This project uses Python, SQL and MySQL to analyse retail sales transactions and generate business insights about product performance, regional sales and customer purchasing behaviour.
 
-The analysis retrieves sales data from a MySQL database, processes it using Python and pandas, performs data quality checks, and exports the results into CSV files for further analysis and reporting.
+The analysis retrieves sales data from a MySQL database, processes it using Python and pandas, performs data quality checks, and exports the results into CSV files for further analysis and reporting. An interactive Power BI dashboard is also developed to visualize key sales performance indicators.
 
 ## 2. Business Problem
 
@@ -21,6 +21,7 @@ Without proper sales analysis, management may struggle to identify its best-perf
 - Analyse customer purchasing performance.
 - Check the dataset for missing values, duplicate records and invalid quantities or prices.
 - Export analysis results into CSV files for reporting and visualization.
+- Develop an interactive Power BI dashboard to communicate business insights.
 
 ## 4. Dataset
 
@@ -90,6 +91,10 @@ Checked for:
 
 Exported the main sales dataset and three analytical summaries into CSV files.
 
+### Step 7: Dashboard Development
+
+Developed an interactive Power BI dashboard to present sales performance using KPI cards, charts and Product and Region slicers.
+
 ## 7. Key Findings
 
 The analysis produced the following results:
@@ -98,9 +103,9 @@ The analysis produced the following results:
 
 | Product | Revenue |
 |---|---:|
-| Laptop | ₦2,500,000 |
-| Phone | ₦1,500,000 |
-| Tablet | ₦900,000 |
+| Laptop | NGN 2,500,000 |
+| Phone | NGN 1,500,000 |
+| Tablet | NGN 900,000 |
 
 Laptops generated the highest revenue.
 
@@ -108,10 +113,10 @@ Laptops generated the highest revenue.
 
 | Region | Revenue |
 |---|---:|
-| Lagos | ₦2,900,000 |
-| Ibadan | ₦1,050,000 |
-| Kano | ₦500,000 |
-| Abuja | ₦450,000 |
+| Lagos | NGN 2,900,000 |
+| Ibadan | NGN 1,050,000 |
+| Kano | NGN 500,000 |
+| Abuja | NGN 450,000 |
 
 Lagos generated the highest sales revenue.
 
@@ -119,18 +124,20 @@ Lagos generated the highest sales revenue.
 
 | Customer | Revenue |
 |---|---:|
-| Ada | ₦1,800,000 |
-| Grace | ₦1,100,000 |
-| Mary | ₦1,050,000 |
-| Peter | ₦500,000 |
-| John | ₦450,000 |
+| Ada | NGN 1,800,000 |
+| Grace | NGN 1,100,000 |
+| Mary | NGN 1,050,000 |
+| Peter | NGN 500,000 |
+| John | NGN 450,000 |
 
 Ada generated the highest customer revenue.
 
 ### Overall Performance
 
-- Total revenue: **₦4,900,000**
+- Total revenue: **NGN 4,900,000**
 - Total orders: **10**
+- Total units sold: **16**
+- Average order value: **NGN 490,000**
 
 ## 8. Business Recommendations
 
@@ -155,6 +162,8 @@ sales-customer-analytics/
 ├── requirements.txt
 ├── database_connection.py
 ├── sales_analysis.py
+├── Retail_Sales_Dashboard.pbix
+├── retail_sales_dashboard.png
 │
 └── output/
     ├── retail_sales_data.csv
@@ -199,9 +208,38 @@ The script retrieves the data, performs the analysis and exports four CSV files 
 - Product performance analysis.
 - Regional performance analysis.
 - Customer performance analysis.
+- Interactive Power BI dashboard (PBIX file).
+- Power BI dashboard screenshot.
 
 ## 13. Conclusion
 
 This project demonstrates how Python, SQL and MySQL can be combined to transform retail transaction data into useful business information.
 
 The analysis helps management understand revenue distribution across products, regions and customers and supports more informed sales decisions.
+
+## 14. Power BI Dashboard
+
+The Power BI dashboard provides an interactive overview of retail sales performance.
+
+### Key Performance Indicators (KPIs)
+
+- Total Revenue: NGN 4,900,000
+- Total Orders: 10
+- Total Units Sold: 16
+- Average Order Value: NGN 490,000
+
+### Dashboard Analysis
+
+- Revenue by Product
+- Revenue by Region
+- Revenue by Customer
+- Revenue Trend Over Time
+- Interactive Product and Region slicers
+
+### Dashboard Preview
+
+![Retail Sales Dashboard](retail_sales_dashboard.png)
+
+### Power BI Report
+
+The interactive Power BI report is available in this repository as `Retail_Sales_Dashboard.pbix`. Download the file and open it using Power BI Desktop to explore the dashboard.
